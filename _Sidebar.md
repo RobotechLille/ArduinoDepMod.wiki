@@ -1,9 +1,9 @@
-* Home
-* Getting started
+* [Présentation](https://github.com/RobotechLille/ArduinoDepMod/wiki)
+* Installation
 * Fonctionalités
     * Timer
     * PWM
-    * Lecture encodeurs
+    * [Lecture encodeurs](https://github.com/RobotechLille/ArduinoDepMod/wiki/Lecture-Encodeurs)
     * Moteur
     * Communication série
     * Odometrie
