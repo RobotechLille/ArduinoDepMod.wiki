@@ -1,6 +1,8 @@
 Installation
 ============
-Pour compiler le code Arduino et l'uploader sur la carte vous aurez besoin des paquets suivants : binutils-avr, avrdude, avr-libc, gcc-avr et makedepend.
+Compilation
+-----------
+Pour compiler le code Arduino et l'uploader sur la carte vous aurez besoin des paquets suivants : _binutils-avr_, _avrdude_, _avr-libc_, _gcc-avr_ et _makedepend_.
 
 Schéma de câblage
 -----------------
