@@ -16,7 +16,7 @@ Fonctionalités
 --------------
 * **Timer**
 * **PWM**
-* [Lecture encodeur](https://github.com/RobotechLille/ArduinoDepMod/wiki/Lecture-Encodeurs) _(WIP)_
+* _[Lecture encodeur](https://github.com/RobotechLille/ArduinoDepMod/wiki/Lecture-Encodeurs)_ (WIP)
 * _Contrôle moteur_
 * **Communication série**
 * _Odometrie_
